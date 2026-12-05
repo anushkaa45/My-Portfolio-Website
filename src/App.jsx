@@ -332,7 +332,7 @@ function App() {
 
           <div className="contact-buttons">
             <a
-              href="mailto:YOUR_EMAIL@example.com"
+              href="mailto:anushkakhade4u@gmail.com"
               className="primary-button"
             >
               <FaEnvelope />
